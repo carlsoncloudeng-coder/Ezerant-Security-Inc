@@ -137,7 +137,7 @@ Ezerant scores all security, operational, vendor, and AI risks on a single unifi
 
 | Finding ID | Finding Summary | Primary Portfolio Project Track |
 | :--- | :--- | :--- |
-| `EZ-FND-01` | **Orphaned Leaver Accounts:** 11 former employees still had active accounts in the AWS Admin Console (with access to hospital staff records) months after leaving; no automated HRIS-to-Entra ID/AWS deprovisioning exists. | IAM (`Entra ID`), GRC Automation (`Tines/Python`), Risk Register |
+| `EZ-FND-01` | **Orphaned Leaver Accounts:** 11 former employees still had active accounts in the AWS Admin Console (with access to hospital staff records) months after leaving; no automated HRIS-to-Entra ID/AWS deprovisioning exists. | IAM (`Entra ID`), GRC Automation, Risk Register |
 | `EZ-FND-02` | **Unverified Supplier Bank Changes:** Finance approves supplier bank-account changes based solely on inbound email requests with zero out-of-band callback verification. | GRC Risk Register, Financial/BEC Controls, Security Awareness |
 | `EZ-FND-03` | **Over-Privileged Support Access:** The support ticketing tool has a single flat permission role, allowing every Tier-1 agent to view full hospital staff rosters even on routine password tickets. | IAM / Least Privilege, SOC 2 CC6, Risk Register |
 | `EZ-FND-04` | **Uncontrolled Laptop Data Exports:** Support agents routinely export ticket reports containing hospital staff contact details as local CSV spreadsheets onto corporate laptops. | M365 Purview DLP (`SC-900`), Endpoint Security, HIPAA |
